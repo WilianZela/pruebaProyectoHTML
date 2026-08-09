@@ -1,0 +1,44 @@
+body {
+    background-color: #290046;
+    color: white;
+
+    font-family: Arial, sans-serif;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor {
+    background-color: #1f2937;
+
+    width: 500px;
+
+    padding: 40px;
+
+    border-radius: 15px;
+
+    text-align: center;
+}
+
+button {
+    background-color: #2563eb;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 20px;
+
+    margin: 8px;
+
+    border-radius: 15px;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
